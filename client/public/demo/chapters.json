@@ -1,0 +1,49 @@
+{
+  "videoUrl": "/demo/swagata-product-demo.mp4",
+  "posterUrl": "/demo/swagata-demo-poster.png",
+  "durationSec": 119.9,
+  "watermark": "mydesignnexus \u2014 Design and developed by https://www.mydesignnexus.in/",
+  "whatsapp": "+91 8861 241984",
+  "chapters": [
+    {
+      "id": "ch1",
+      "label": "01 - Multilingual AI Chat",
+      "startSec": 0.0
+    },
+    {
+      "id": "ch2",
+      "label": "02 - Live Workspace Dashboard",
+      "startSec": 16.0
+    },
+    {
+      "id": "ch3",
+      "label": "03 - Conflict-Free Calendar",
+      "startSec": 31.7
+    },
+    {
+      "id": "ch4",
+      "label": "04 - Unified Inbox & Take Over",
+      "startSec": 45.1
+    },
+    {
+      "id": "ch5",
+      "label": "05 - AI Receptionist Console",
+      "startSec": 61.2
+    },
+    {
+      "id": "ch6",
+      "label": "06 - AI Call Logs & Transcripts",
+      "startSec": 76.6
+    },
+    {
+      "id": "ch7",
+      "label": "07 - Reminders & Services",
+      "startSec": 88.5
+    },
+    {
+      "id": "ch8",
+      "label": "08 - Analytics & Contact Us",
+      "startSec": 101.5
+    }
+  ]
+}
